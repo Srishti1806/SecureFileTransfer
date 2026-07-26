@@ -1,0 +1,31 @@
+# Python Cache
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# Logs
+logs/*.log
+logs/*.csv
+
+# Reports
+reports_output/
+
+# OS Files
+Thumbs.db
+.DS_Store
+
+# Python
+*.pyo
+*.pyd
+
+# Temporary Files
+*.tmp
+
+# SQLite
+*.db
